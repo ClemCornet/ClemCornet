@@ -1,4 +1,4 @@
-### Frontend developer based in Paris
+### Fullstack web developer based in Paris
 
 I enjoy creating complex user interfaces and continuously experimenting with new technologies and techniques. Some of my favorite tools include **VueJS/Nuxt, ReactJS, Jamstack (Strapi), GraphQL and Tailwind.**
 
